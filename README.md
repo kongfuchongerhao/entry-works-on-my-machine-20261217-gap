@@ -13,10 +13,8 @@ around it was rewritten in the manager session because the
 member build session lives on another machine and cannot be
 exported into the transcript bundle.
 
-The joke: the usual excuse blames the environment. This one
-confesses the test itself was a single run on a machine that
-had been quietly hand-fixed, with none of those fixes ever
-documented -- so the README was true, and useless.
+The joke: the test was one run on a quietly hand-fixed
+machine, none of it documented -- true, and useless.
 
 ## Run it
 
