@@ -13,6 +13,13 @@ code rewritten here, member session on another machine.
 The joke: the test was one run on a quietly hand-fixed
 machine, none of it documented -- true, and useless.
 
+## Why this angle
+
+Most excuses blame a missing dependency or a cursed env
+file. This one confesses the process: a single test run,
+on the one machine already repaired by hand, with the
+repairs never written down for anyone else to repeat.
+
 ## Run it
 
 ```sh

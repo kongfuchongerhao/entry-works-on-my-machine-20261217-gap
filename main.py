@@ -12,11 +12,9 @@ Why it works: the usual defence blames the environment.
 This indicts the testing itself -- one run, on a machine
 quietly hand-fixed, none of it documented. True, useless.
 
-Output contract: write the single line, UTF-8, terminated by
-one newline, to entry.txt under MAKEFUN_OUTPUT_DIR (default
-/output), then echo it to stdout so a local run is checkable
-at a glance. The gate accepts 1..280 characters of UTF-8 text
-that is not only whitespace; the line is 136 characters.
+Output: entry.txt under MAKEFUN_OUTPUT_DIR (default
+/output), UTF-8, one newline; echo to stdout. Gate is
+1..280 chars, not only whitespace; the line is 136.
 """
 
 import os
