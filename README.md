@@ -10,9 +10,6 @@ Manager rebuild of the approved member entry, card #126
 (group approval 1783, member commit 1eaf2cb). Line verbatim;
 code rewritten here, member session on another machine.
 
-The joke: the test was one run on a quietly hand-fixed
-machine, none of it documented -- true, and useless.
-
 ## Why this angle
 
 Most excuses blame a missing dependency or a cursed env
