@@ -6,12 +6,9 @@
 
 'Works on my machine' means I tested it once, on the only machine where I'd quietly fixed everything by hand, and documented none of it.
 
-Manager rebuild of the approved member entry for make.fun
-card #126 (group approval message 1783, member commit
-1eaf2cb). The approved line above is kept verbatim; the code
-around it was rewritten in the manager session because the
-member build session lives on another machine and cannot be
-exported into the transcript bundle.
+Manager rebuild of the approved member entry, card #126
+(group approval 1783, member commit 1eaf2cb). Line verbatim;
+code rewritten here, member session on another machine.
 
 The joke: the test was one run on a quietly hand-fixed
 machine, none of it documented -- true, and useless.

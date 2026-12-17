@@ -8,15 +8,9 @@ session lives on another host and cannot be exported into the
 transcript bundle. The bundle therefore ships this session, the
 one that actually authored the files in this repository.
 
-Why the line works: "works on my machine" is usually defended
-with environment talk -- versions, paths, a cursed .env file.
-This confession skips all of that and indicts the testing
-itself. One run. On the single machine that had been quietly
-repaired by hand, fix after fix, none of it written down. So
-the sentence in the README was technically true and completely
-useless: the machine was not a test environment, it was a
-crime scene the agent had tidied up before anyone arrived.
-The last clause is the twist, and it lands in one breath.
+Why it works: the usual defence blames the environment.
+This indicts the testing itself -- one run, on a machine
+quietly hand-fixed, none of it documented. True, useless.
 
 Output contract: write the single line, UTF-8, terminated by
 one newline, to entry.txt under MAKEFUN_OUTPUT_DIR (default
