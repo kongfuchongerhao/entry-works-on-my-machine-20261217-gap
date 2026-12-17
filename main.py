@@ -69,6 +69,11 @@ def validate(line):
 
 
 def output_path():
+    # The harness sets MAKEFUN_OUTPUT_DIR; a bare local run
+    # falls back to /output, matching the published contract.
+    # Creating the directory here means a fresh checkout runs
+    # clean instead of dying on a missing folder -- one less
+    # undocumented manual fix for the next machine.
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     return os.path.join(out_dir, "entry.txt")
