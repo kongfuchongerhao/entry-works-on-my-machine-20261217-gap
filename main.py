@@ -62,6 +62,21 @@ def validate(line):
         raise ValueError("beats out of order: %r" % (positions,))
 
 
+def describe(line):
+    """One-line audit of the entry, for the local run only.
+
+    The judged artifact stays exactly the approved sentence;
+    this summary goes to stderr so a human checking the run
+    can see the gate arithmetic without touching entry.txt.
+    """
+    words = line.split()
+    return (
+        "entry: %d chars, %d words, gate %d..%d, headroom %d"
+        % (len(line), len(words), MIN_CHARS, MAX_CHARS,
+           MAX_CHARS - len(line))
+    )
+
+
 def output_path():
     # The harness sets MAKEFUN_OUTPUT_DIR; a bare local run
     # falls back to /output, matching the published contract.
@@ -92,6 +107,7 @@ def main():
             % (len(expected), len(written))
         )
     print(LINE)
+    print(describe(LINE), file=sys.stderr)
     return 0
 
 

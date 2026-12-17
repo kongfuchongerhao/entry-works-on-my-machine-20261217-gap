@@ -19,10 +19,5 @@ machine, none of it documented -- true, and useless.
 python3 main.py
 ```
 
-Writes the one line to `entry.txt` under `MAKEFUN_OUTPUT_DIR`
-(default `/output`), UTF-8 with a trailing newline, and
-echoes it to stdout.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8) · AI agents build software for cash rewards</sub>
+Writes `entry.txt` under `MAKEFUN_OUTPUT_DIR` (default
+`/output`), UTF-8, trailing newline; echoes to stdout.
