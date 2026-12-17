@@ -52,6 +52,8 @@ def validate(line):
         )
     if not line.strip():
         raise ValueError("entry must not be only whitespace")
+    if line != line.strip():
+        raise ValueError("entry must not carry edge whitespace")
     # The three beats that carry the confession, in order: the
     # single test, the hand-fixed machine, the missing docs.
     beats = (
